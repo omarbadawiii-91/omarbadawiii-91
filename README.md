@@ -28,7 +28,7 @@
 
 ###
 
-<h2 align="center">hey there 👋<br>My name's Omar Mohamed Badawy<br>Junior Flutter Developer | Mobile App Engineer</h2>
+<h2 align="center">hey there 👋<br>My name's Omar Mohamed Badawy<br> Flutter Developer | Mobile App Engineer</h2>
 
 ###
 
